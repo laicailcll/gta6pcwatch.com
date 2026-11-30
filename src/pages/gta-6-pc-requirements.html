@@ -3,29 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-lastmod" content="2026-11-27">
-  <meta name="description" content="Check the official GTA 6 PC requirements and compare your graphics card, processor, and memory with Rockstar’s minimum and recommended specifications when published.">
+  <meta name="page-lastmod" content="2026-12-01">
+  <meta name="description" content="GTA 6 PC requirements remain unannounced. Check the official platform status, verify an unofficial specs table, and find the official channels to watch.">
   <link rel="canonical" href="https://gta6pcwatch.com/gta-6-pc-requirements">
   <link rel="stylesheet" href="/site.css">
-  <script type="module" src="/requirements-checker.js?v=3"></script>
-  <style>
-    .spec-table th:first-child { width: 20%; }
-    .spec-table th:nth-child(2), .spec-table th:nth-child(3) { width: 25%; }
-    .pc-checker { margin-block: 1rem; padding: .85rem; background: #1e2232; border: 1px solid #42475b; border-radius: .5rem; }
-    .pc-inputs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; margin-block: .65rem; }
-    .pc-inputs label { display: grid; gap: .25rem; font-weight: 650; min-width: 0; }
-    .pc-inputs select { width: 100%; min-width: 0; min-height: 2.75rem; padding: .35rem; font: inherit; font-size: 1rem; color: inherit; background: #151825; border: 1px solid #646b83; border-radius: .25rem; }
-    .pc-result { display: block; border-inline-start: .2rem solid #aaf2de; padding-inline-start: .65rem; overflow-wrap: anywhere; }
-    .reference-guide { margin-top: 1rem; }
-    .reference-guide table { min-width: 44rem; table-layout: auto; }
-    .reference-guide th { width: auto; }
-    .hardware-basis { margin-top: .45rem; }
-    .hardware-basis:empty { display: none; }
-    .reference-guide details { margin-top: .65rem; }
-    .spec-faq dt { font-weight: 700; margin-top: .75rem; }
-    .spec-faq dd { margin: .2rem 0 0; }
-    @media (max-width: 36rem) { .pc-inputs { grid-template-columns: 1fr; } }
-  </style>
   <title>GTA 6 PC Requirements | GTA 6 PC Watch</title>
 </head>
 <body>
@@ -34,141 +15,61 @@
   <main class="shell" id="main">
     <section class="intro" aria-labelledby="title">
       <h1 id="title">GTA 6 PC Requirements</h1>
-      <p class="answer"><strong>Rockstar has not published minimum or recommended GTA 6 PC requirements.</strong> The checker below compares your hardware with the published PC requirements for Red Dead Redemption 2 and GTA V Enhanced.</p>
-    </section>
-    <section class="evidence" aria-label="Official PC specifications compared with your PC">
-      <table class="spec-table">
-        <thead><tr><th scope="col">Part</th><th scope="col">Minimum</th><th scope="col">Recommended</th><th scope="col">Your PC</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">GPU</th><td>Not announced</td><td>Not announced</td><td id="your-gpu">Not selected</td></tr>
-          <tr><th scope="row">CPU</th><td>Not announced</td><td>Not announced</td><td id="your-cpu">Not selected</td></tr>
-          <tr><th scope="row">RAM</th><td>Not announced</td><td>Not announced</td><td id="your-ram">Not selected</td></tr>
-        </tbody>
-      </table>
-    </section>
-    <section class="pc-checker" aria-labelledby="checker-title">
-      <h2 id="checker-title">Compare your PC with Rockstar’s earlier games</h2>
-      <div class="pc-inputs">
-        <label for="gpu">Graphics card
-          <select id="gpu">
-            <option value="">Choose your GPU</option>
-            <optgroup label="RDR2 minimum and recommended" data-reference="rdr2">
-              <option>GeForce GTX 770 (2 GB)</option><option>Radeon R9 280 (3 GB)</option>
-              <option>GeForce GTX 1060 (6 GB)</option><option>Radeon RX 480 (4 GB)</option>
-            </optgroup>
-            <optgroup label="GTA V Enhanced recommended" data-reference="gtav">
-              <option>GeForce RTX 3060 (8 GB)</option><option>Radeon RX 6600 XT (8 GB)</option>
-            </optgroup>
-            <option>Unknown / model not listed</option>
-          </select>
-        </label>
-        <label for="cpu">Processor
-          <select id="cpu">
-            <option value="">Choose your CPU</option>
-            <optgroup label="RDR2 minimum and recommended" data-reference="rdr2">
-              <option>Core i5-2500K</option><option>AMD FX-6300</option>
-              <option>Core i7-4770K</option><option>Ryzen 5 1500X</option>
-            </optgroup>
-            <optgroup label="GTA V Enhanced recommended" data-reference="gtav">
-              <option>Core i5-9600K</option><option>Ryzen 5 3600</option>
-            </optgroup>
-            <option>Unknown / model not listed</option>
-          </select>
-        </label>
-        <label for="ram">Memory
-          <select id="ram">
-            <option value="">Choose your RAM</option>
-            <option value="4">4 GB</option><option value="8">8 GB</option><option value="12">12 GB</option>
-            <option value="16" data-dual-channel>16 GB or more, dual-channel</option>
-            <option value="16-plus">16 GB or more, single-channel or unsure</option>
-            <option value="unknown">Unknown / capacity not listed</option>
-          </select>
-        </label>
-      </div>
-      <output class="pc-result" for="gpu cpu ram" aria-live="polite" aria-atomic="true"><strong id="reference-tier">Historical reference only (not official GTA 6 specs)</strong> <span id="reference-detail">Choose your graphics card, processor, and memory to check a reference tier.</span></output>
-      <ul id="hardware-basis" class="log checked hardware-basis" aria-label="Sources for your selected hardware"></ul>
-      <div class="reference-guide">
-        <h3 id="reference-specs">Official PC specs behind the reference tiers</h3>
-        <p>Rockstar’s published GPU and CPU models are exact matches. Other desktop models are marked inferred and compared within the same vendor by generation, product class, and available VRAM for GPUs. The checker tests the GTA V Enhanced recommendation first. For the lower tier it accepts parts that meet either hardware reference and checks the RDR2 minimum RAM. Windows and storage are shown for context. Unlisted models stay unverified.</p>
-        <details>
-          <summary>See the basis for each graphics card and processor</summary>
-          <ul id="hardware-catalog" class="log checked"></ul>
-        </details>
-        <div class="wide-table" role="region" aria-labelledby="reference-specs" tabindex="0">
-          <table>
-            <thead><tr><th scope="col">Official profile</th><th scope="col">GPU and VRAM</th><th scope="col">CPU</th><th scope="col">RAM</th><th scope="col">Windows and storage</th><th scope="col">Sources</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">RDR2 minimum</th><td>GTX 770 (2 GB) or R9 280 (3 GB)</td><td>Core i5-2500K or FX-6300</td><td>8 GB</td><td>Windows 10 64-bit, 150 GB HDD</td><td><a href="https://support.rockstargames.com/articles/1LqwiYbHeiSyo3dtcVyS1N/red-dead-redemption-2-pc-system-requirements">Rockstar</a> · <a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/?cc=nl&amp;l=english#sysreq">Steam</a></td></tr>
-              <tr><th scope="row">RDR2 recommended</th><td>GTX 1060 (6 GB) or RX 480 (4 GB)</td><td>Core i7-4770K or Ryzen 5 1500X</td><td>12 GB</td><td>Windows 10 64-bit, 150 GB HDD</td><td><a href="https://support.rockstargames.com/articles/1LqwiYbHeiSyo3dtcVyS1N/red-dead-redemption-2-pc-system-requirements">Rockstar</a> · <a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/?cc=nl&amp;l=english#sysreq">Steam</a></td></tr>
-              <tr><th scope="row">GTA V Enhanced minimum</th><td>GTX 1630 (4 GB) or RX 6400 (4 GB)</td><td>Core i7-4770 or FX-9590</td><td>8 GB</td><td>Windows 10, 105 GB SSD</td><td><a href="https://support.rockstargames.com/articles/lMQXeP2Z1mN3g9oZiBZFR/grand-theft-auto-v-pc-system-requirements">Rockstar</a> · <a href="https://store.steampowered.com/app/3240220/Grand_Theft_Auto_VEnhanced/#sysreq">Steam</a></td></tr>
-              <tr><th scope="row">GTA V Enhanced recommended</th><td>RTX 3060 (8 GB) or RX 6600 XT (8 GB)</td><td>Core i5-9600K or Ryzen 5 3600</td><td>16 GB dual-channel</td><td>Windows 11, 105 GB DirectStorage-compatible SSD</td><td><a href="https://support.rockstargames.com/articles/lMQXeP2Z1mN3g9oZiBZFR/grand-theft-auto-v-pc-system-requirements">Rockstar</a> · <a href="https://store.steampowered.com/app/3240220/Grand_Theft_Auto_VEnhanced/#sysreq">Steam</a></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-    <section class="details" aria-label="Official sources and common questions">
-      <p class="checked">Source check <time datetime="2026-11-27">November 27, 2026</time> · <a href="https://www.rockstargames.com/VI">Rockstar’s platform list</a> · <a href="https://store.steampowered.com/search/?term=Grand+Theft+Auto+VI">Steam catalog search</a></p>
-      <dl class="spec-faq">
-        <dt>Do the GTA 6 requirements cover Windows yet?</dt>
-        <dd>Rockstar lists PS5 and Xbox Series X|S. Its installation article covers console storage. Steam’s catalog shows no official GTA 6 product page with Windows requirements. <a href="https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements">Rockstar installation support</a></dd>
-        <dt>What does “GTA 6 sys req” mean?</dt>
-        <dd>It’s shorthand for the game’s system requirements. A GTA 6 spec for Windows would identify hardware and software requirements for the PC edition.</dd>
-        <dt>Which GTA 6 specifications matter for this checker?</dt>
-        <dd>Use the exact graphics card and processor models and the amount of system RAM installed. Choose Unknown if your model or capacity is missing.</dd>
-        <dt>Are the GTA 6 minimum requirements and GTA 6 recommended specs available?</dt>
-        <dd>Neither set has been announced for PC. Check the <a href="/gta-6-steam">GTA 6 Steam tracker</a> for store availability and the <a href="/">GTA 6 PC release date tracker</a> for Windows release announcements.</dd>
-      </dl>
-      <p class="checked">For the story’s cast, see the <a href="/gta-6-characters">GTA 6 characters guide</a>.</p>
-      <p class="checked">For console button sequences reported by published guides, see <a href="/gta-6-cheat-codes">GTA 6 cheat codes</a>.</p>
-    </section>
-    <section class="evidence" aria-labelledby="history">
-      <h2 id="history">When earlier Rockstar games reached PC</h2>
-      <div class="wide-table" role="region" aria-labelledby="history" tabindex="0">
-        <table aria-describedby="gap-method" style="min-width: 44rem; table-layout: auto">
-          <thead><tr><th scope="col">Game</th><th scope="col">First console release</th><th scope="col">PC release</th><th scope="col">Steam release</th><th scope="col">Console to PC days</th><th scope="col">Console to Steam days</th></tr></thead>
-          <tbody>
-            <tr>
-              <th scope="row">Grand Theft Auto IV</th>
-              <td><a href="https://ir.take2games.com/static-files/9b73afd3-326d-4260-8429-30db4df679d7"><time datetime="2008-04-29">Apr 29, 2008</time></a></td>
-              <td><a href="https://ir.take2games.com/static-files/d951bd08-800d-4b48-8822-0beca398615f"><time datetime="2008-12-02">Dec 2, 2008</time></a></td>
-              <td><a href="https://store.steampowered.com/oldnews/2072"><time datetime="2008-12-02">Dec 2, 2008</time></a></td>
-              <td>217</td><td>217</td>
-            </tr>
-            <tr>
-              <th scope="row">Grand Theft Auto V</th>
-              <td><a href="https://ir.take2games.com/static-files/dd93d264-3d54-404a-ab30-bc6c0fa07ed2"><time datetime="2013-09-17">Sep 17, 2013</time></a></td>
-              <td><a href="https://ir.take2games.com/static-files/c3cbc907-5f3d-41a7-bed4-fe15e9debbf6"><time datetime="2015-04-14">Apr 14, 2015</time></a></td>
-              <td><a href="https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/"><time datetime="2015-04-14">Apr 14, 2015</time></a></td>
-              <td>574</td><td>574</td>
-            </tr>
-            <tr>
-              <th scope="row">Red Dead Redemption 2</th>
-              <td><a href="https://store.rockstargames.com/game/buy-red-dead-redemption-2?drm=PlayStation"><time datetime="2018-10-26">Oct 26, 2018</time></a></td>
-              <td><a href="https://ir.take2games.com/node/26451/pdf"><time datetime="2019-11-05">Nov 5, 2019</time></a></td>
-              <td><a href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/?cc=nl&amp;l=english"><time datetime="2019-12-05">Dec 5, 2019</time></a></td>
-              <td>375</td><td>405</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <ul class="log checked" aria-label="Calendar-day calculations">
-        <li>GTA IV — PC: 2008-12-02 − 2008-04-29 = 217 days. Steam: 2008-12-02 − 2008-04-29 = 217 days.</li>
-        <li>GTA V — PC: 2015-04-14 − 2013-09-17 = 574 days. Steam: 2015-04-14 − 2013-09-17 = 574 days.</li>
-        <li>RDR2 — PC: 2019-11-05 − 2018-10-26 = 375 days. Steam: 2019-12-05 − 2018-10-26 = 405 days.</li>
-      </ul>
-      <p class="checked" id="gap-method">Both columns start at the first console release and count calendar days to either the first Windows release or the first Steam release. GTA IV and GTA V reached Steam on their listed PC release dates, while Red Dead Redemption 2 reached Steam 30 days after its PC debut (December 5 minus November 5, 2019).</p>
-      <p class="checked">This history gives no timetable or hardware target for GTA 6.</p>
+      <p class="answer"><strong>Rockstar has not published GTA 6 PC requirements; circulating PC specs tables are not an official release.</strong></p>
+      <p class="checked">Platforms listed: <a href="https://www.rockstargames.com/VI">PlayStation 5 and Xbox Series X|S</a>.</p>
+      <p class="checked">Platform launch announcement checked: <a href="https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available"><time datetime="2026-11-19">November 19, 2026</time></a>.</p>
+      <p class="checked">Official sources checked: <time datetime="2026-12-01">December 1, 2026</time> (Japan Standard Time).</p>
     </section>
     <div class="details">
+      <section aria-labelledby="official-status">
+        <h2 id="official-status">What has officially been announced?</h2>
+        <p><a href="https://www.rockstargames.com/VI">Rockstar’s GTA VI product page</a> lists PlayStation 5 and Xbox Series X|S. The <a href="https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available">official launch announcement published by Take-Two</a> identifies those console platforms. Neither source supplies a Windows edition or PC hardware requirements in the material checked on December 1, 2026.</p>
+        <p>The GTA 6 system requirements for PC therefore remain unannounced. Console installation information does not establish PC requirements.</p>
+        <p>Rockstar’s linked Newswire launch page opened without a readable article body during this check. We checked the platform statement against its readable product page and the official Take-Two announcement instead; the loading failure is not evidence about PC availability.</p>
+      </section>
+      <section aria-labelledby="no-official-table">
+        <h2 id="no-official-table">Why is there no official PC requirements table?</h2>
+        <p>A requirements table describes a particular platform edition. The official material checked here has not announced that PC edition or its requirements, so there is no published PC specification against which we can judge a machine.</p>
+        <p>This limits what can be verified today. It does not mean a PC edition cannot be announced later. Hardware targets copied from another game, estimated from a console, or presented without an official statement do not become official GTA 6 requirements because they appear in a polished table.</p>
+        <p>For launch timing, follow our <a href="/">GTA 6 PC release date tracker</a>. For purchase and wishlist availability, see our <a href="/gta-6-steam">GTA 6 Steam page check</a>.</p>
+      </section>
+      <section aria-labelledby="check-a-table">
+        <h2 id="check-a-table">How to check an unofficial GTA 6 spec table</h2>
+        <p>Start with its evidence, not its appearance. Apply these three checks before treating a list as official.</p>
+        <ol>
+          <li><strong>Follow the claim to Rockstar or Take-Two.</strong> Open the original link. Does the actual wording identify GTA VI, a PC edition, and the requirements being claimed? A generic company homepage or a console announcement does not support a PC table. Without a matching original statement, mark it unverified.</li>
+          <li><strong>Check for an older game’s requirements.</strong> Read which game and edition the cited original actually names. Relabelling an earlier title’s table does not turn it into GTA VI requirements. Similarity is a warning to investigate, not proof of fabrication by itself.</li>
+          <li><strong>Compare publication dates.</strong> Keep the table’s date separate from the official statement’s date. A table published before an official PC announcement cannot be presented as that announcement’s official requirements. A newer date alone does not validate it either.</li>
+        </ol>
+        <p>If the original source, exact wording, or timing cannot be established, the verdict is <strong>unverifiable</strong>. A clearly labelled estimate remains an estimate; a claim to be official requires a matching official source.</p>
+        <p>No specific circulating table is reproduced here. We have not tested GTA VI on PC. This guide supplies no predicted hardware models, memory targets, frame rates, or download sizes.</p>
+      </section>
+      <section aria-labelledby="official-channels">
+        <h2 id="official-channels">Where should an official announcement appear?</h2>
+        <p>Check the <a href="https://www.rockstargames.com/VI">Rockstar GTA VI product page</a>, <a href="https://www.rockstargames.com/newswire">Rockstar Newswire</a>, <a href="https://support.rockstargames.com/">Rockstar Support</a>, and <a href="https://www.take2games.com/ir/press-releases">Take-Two’s official press releases</a>. These are channels to watch, not a promise about which will publish first. Follow the official announcement to any store listing it identifies.</p>
+        <p>Requirements, specifications and specs are different names for the same PC hardware-and-software question. These answers belong together rather than on separate near-identical pages.</p>
+        <h3>What are the GTA 6 minimum requirements?</h3>
+        <p>No official PC minimum requirements were found in the sources checked on December 1, 2026. Without that published baseline, this page cannot tell you a machine meets it.</p>
+        <h3>What are the GTA 6 recommended specs?</h3>
+        <p>Rockstar has not published a recommended PC specification in the checked material. Another Rockstar game’s recommendation is not a GTA VI recommendation.</p>
+        <h3>Are GTA 6 specifications available for Windows?</h3>
+        <p>No official Windows specification appears in the sources checked here. The product page names console platforms, which do not define a PC hardware target.</p>
+        <h3>Does a GTA 6 spec chart prove my PC can run it?</h3>
+        <p>No. First establish that the chart traces to an official PC requirements announcement. Without that evidence, a compatibility verdict based on the chart inherits its uncertainty.</p>
+        <h3>Are GTA 6 system requirements the same as console installation requirements?</h3>
+        <p>No. The platform and edition must match. Console installation guidance cannot replace a Windows requirements announcement.</p>
+        <h3>Can the GTA 6 requirements change after publication?</h3>
+        <p>We cannot predict a future specification or revision. If an official PC requirements page is published and later changes, we will distinguish the new wording from the previous version and record the dates.</p>
+      </section>
       <section aria-labelledby="updates">
-        <h2 id="updates">How this page will be updated</h2>
-        <p>When Rockstar publishes PC requirements, we’ll update the answer at the top and list each officially stated minimum and recommended specification alongside its source. The log below will record the date and exactly what changed. If Rockstar publishes only part of the spec, the remaining fields will stay unconfirmed.</p>
+        <h2 id="updates">How will this page be updated?</h2>
+        <p>When an official PC announcement is found during a source check, we will verify the original before changing this page. We will update the opening answer, separate minimum from recommended requirements only where the source does so, and link the published claims to it. Missing details will remain unannounced.</p>
+        <p>There is no guaranteed same-day turnaround. The log records when we checked and what changed, rather than implying continuous monitoring or an instant response.</p>
         <h3>Page update log</h3>
         <ul class="log">
-          <li><time datetime="2026-11-26">November 26, 2026</time> — Published the initial official status and checked the console and Windows release dates for the three games above.</li>
-          <li><time datetime="2026-11-27">November 27, 2026</time> — Added comparison tiers based on the published RDR2 and GTA V Enhanced PC specifications.</li>
-          <li><time datetime="2026-11-27">November 27, 2026</time> — Added documented desktop hardware mappings and separated GPU variants with different VRAM capacities.</li>
+          <li><time datetime="2026-11-26">November 26, 2026</time> — Published the initial official-status guide.</li>
+          <li><time datetime="2026-11-27">November 27, 2026</time> — Added a historical hardware reference checker.</li>
+          <li><time datetime="2026-12-01">December 1, 2026</time> — Rechecked the official product page and launch announcement, removed the historical checker and hardware tables, and added source-verification steps and PC requirements questions.</li>
         </ul>
       </section>
     </div>
