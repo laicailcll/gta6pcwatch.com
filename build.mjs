@@ -4,6 +4,7 @@ import { join } from 'node:path';
 const site = 'https://gta6pcwatch.com';
 const pages = 'src/pages';
 const output = 'dist';
+const navigation = (await readFile('src/partials/site-nav.html', 'utf8')).trim();
 
 async function collectPages(directory, prefix = '') {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -20,12 +21,17 @@ function xml(value) {
 }
 
 const urls = [];
+const renderedPages = [];
 for (const path of await collectPages(pages)) {
   const html = await readFile(join(pages, path), 'utf8');
   const lastmod = html.match(/<meta name="page-lastmod" content="(\d{4}-\d{2}-\d{2})">/)?.[1];
   if (!lastmod) throw new Error('Missing page-lastmod in ' + path);
   const route = '/' + path.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/\/$/, '');
   const url = site + encodeURI(route);
+  const currentNavigation = navigation.replaceAll(
+    'href="' + route + '"', 'href="' + route + '" aria-current="page"');
+  if (!html.includes('</header>')) throw new Error('Missing header in ' + path);
+  renderedPages.push({ path, html: html.replace('</header>', '\n' + currentNavigation + '\n  </header>') });
   urls.push('  <url><loc>' + xml(url) + '</loc><lastmod>' + lastmod + '</lastmod></url>');
 }
 
@@ -33,6 +39,7 @@ if (!urls.length) throw new Error('No pages found');
 await rm(output, { force: true, recursive: true });
 await mkdir(output, { recursive: true });
 await cp(pages, output, { recursive: true });
+for (const page of renderedPages) await writeFile(join(output, page.path), page.html);
 await cp('src/static', output, { recursive: true });
 await writeFile(join(output, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: ' + site + '/sitemap.xml\n');
 await writeFile(join(output, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n'
