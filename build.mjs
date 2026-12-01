@@ -1,10 +1,12 @@
 import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const site = 'https://gta6pcwatch.com';
 const pages = 'src/pages';
 const output = 'dist';
 const navigation = (await readFile('src/partials/site-nav.html', 'utf8')).trim();
+const styleVersion = createHash('sha256').update(await readFile('src/static/site.css')).digest('hex').slice(0, 12);
 
 async function collectPages(directory, prefix = '') {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -31,7 +33,8 @@ for (const path of await collectPages(pages)) {
   const currentNavigation = navigation.replaceAll(
     'href="' + route + '"', 'href="' + route + '" aria-current="page"');
   if (!html.includes('</header>')) throw new Error('Missing header in ' + path);
-  renderedPages.push({ path, html: html.replace('</header>', '\n' + currentNavigation + '\n  </header>') });
+  renderedPages.push({ path, html: html.replace('</header>', '\n' + currentNavigation + '\n  </header>')
+    .replace('href="/site.css"', 'href="/site.css?v=' + styleVersion + '"') });
   urls.push('  <url><loc>' + xml(url) + '</loc><lastmod>' + lastmod + '</lastmod></url>');
 }
 
