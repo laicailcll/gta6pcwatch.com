@@ -267,6 +267,10 @@
     "source": "https://www.rockstargames.com/VI",
     "anchor": "tracker-2026-12-02-pc-status",
     "type": "check",
-    "checkedOn": "2026-12-02"
+    "checkedOn": "2026-12-02",
+    "related": {
+      "href": "/gta-6-steam",
+      "label": "GTA 6 Steam store and preorder checks"
+    }
   }
 ]

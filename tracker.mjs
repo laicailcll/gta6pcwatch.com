@@ -70,7 +70,9 @@ function replaceMarker(html, name, value) {
 function entryItem(entry) {
   const label = entry.type === 'unverified' ? 'Unverified report'
     : entry.type === 'check' ? 'Site check' : 'Official announcement';
-  return `<li>${dateTag(entry.date)} · ${label} · <strong>${escapeHtml(entry.title)}</strong>. ${escapeHtml(entry.fact)} <a href="${escapeHtml(entry.source)}">Source</a> · <a href="/sources-checked#${entry.anchor}">Check record</a></li>`;
+  const related = entry.related
+    ? ` · <a href="${escapeHtml(entry.related.href)}">${escapeHtml(entry.related.label)}</a>` : '';
+  return `<li>${dateTag(entry.date)} · ${label} · <strong>${escapeHtml(entry.title)}</strong>. ${escapeHtml(entry.fact)} <a href="${escapeHtml(entry.source)}">Source</a> · <a href="/sources-checked#${entry.anchor}">Check record</a>${related}</li>`;
 }
 
 function scopeRecord(entry) {
@@ -90,6 +92,13 @@ export async function makeTracker() {
       || !types.has(type) || !/^tracker-[a-z0-9-]+$/.test(anchor ?? '')
       || anchors.has(anchor) || typeof source !== 'string' || new URL(source).protocol !== 'https:') {
       throw new Error(`Invalid or duplicate tracker entry: ${anchor ?? title}`);
+    }
+    if (entry.related !== undefined) {
+      const { href, label } = entry.related ?? {};
+      if (typeof href !== 'string' || !/^\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(href)
+        || typeof label !== 'string' || !label.trim()) {
+        throw new Error(`Invalid tracker related link: ${anchor}`);
+      }
     }
     anchors.add(anchor);
   }
