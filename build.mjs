@@ -1,6 +1,7 @@
 import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
+import { makeTracker } from './tracker.mjs';
 
 const site = 'https://gta6pcwatch.com';
 const pages = 'src/pages';
@@ -22,10 +23,13 @@ function xml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
+const tracker = await makeTracker();
 const urls = [];
 const renderedPages = [];
 for (const path of await collectPages(pages)) {
-  const html = await readFile(join(pages, path), 'utf8');
+  let html = await readFile(join(pages, path), 'utf8');
+  if (path === 'index.html') html = tracker.home(html);
+  if (path === 'sources-checked.html') html = tracker.records(html);
   const lastmod = html.match(/<meta name="page-lastmod" content="(\d{4}-\d{2}-\d{2})">/)?.[1];
   if (!lastmod) throw new Error('Missing page-lastmod in ' + path);
   const route = '/' + path.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/\/$/, '');

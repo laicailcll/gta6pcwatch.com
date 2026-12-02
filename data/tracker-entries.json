@@ -1,0 +1,272 @@
+[
+  {
+    "date": "2023-12-04",
+    "title": "First trailer",
+    "fact": "Rockstar published the first GTA VI trailer.",
+    "source": "https://www.rockstargames.com/VI/trailer-1",
+    "anchor": "tracker-2023-12-04-trailer-1",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2023-12-04",
+    "title": "GTA VI announced",
+    "fact": "Take-Two announced GTA VI for PlayStation 5 and Xbox Series X|S with a 2025 release window.",
+    "source": "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-coming-2025",
+    "anchor": "tracker-2023-12-04-announcement",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2023-12-05",
+    "title": "Newswire posts Trailer 1",
+    "fact": "Rockstar linked the first trailer from its Newswire the day after the trailer date shown on its video page.",
+    "source": "https://www.rockstargames.com/newswire/article/8978kok9385a82/grand-theft-auto-vi-watch-trailer-1-now",
+    "anchor": "tracker-2023-12-05-newswire-trailer-1",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2024-05-16",
+    "title": "Fall release window",
+    "fact": "Take-Two narrowed its 2025 release window to fall 2025.",
+    "source": "https://www.take2games.com/ir/news/take-two-interactive-software-inc-reports-results-fourth-0",
+    "anchor": "tracker-2024-05-16-fall-window",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2025-05-02",
+    "title": "First exact console date",
+    "fact": "Rockstar moved the planned release to May 26, 2026.",
+    "source": "https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026",
+    "anchor": "tracker-2025-05-02-date-may",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2025-05-06",
+    "title": "Trailer 2",
+    "fact": "Rockstar published GTA VI Trailer 2.",
+    "source": "https://www.rockstargames.com/VI/trailer-2",
+    "anchor": "tracker-2025-05-06-trailer-2",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2025-05-15",
+    "title": "Take-Two fiscal 2025 results",
+    "fact": "Take-Two listed May 26, 2026 in its release schedule for GTA VI.",
+    "source": "https://www.take2games.com/ir/news/take-two-interactive-software-inc-reports-results-fourth-1",
+    "anchor": "tracker-2025-05-15-fiscal-2025",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2025-11-06",
+    "title": "Console release moves to November",
+    "fact": "Rockstar moved the planned release to November 19, 2026.",
+    "source": "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026",
+    "anchor": "tracker-2025-11-06-date-november",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2025-11-06",
+    "title": "Take-Two confirms revised date",
+    "fact": "Take-Two’s quarterly release listed November 19, 2026 as the revised launch date.",
+    "source": "https://www.take2games.com/ir/news/take-two-interactive-software-inc-reports-results-fiscal-3",
+    "anchor": "tracker-2025-11-06-fiscal-q2-2026",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-06-18",
+    "title": "Preorder date announced",
+    "fact": "Rockstar said console preorders would start June 25.",
+    "source": "https://www.rockstargames.com/newswire/article/517oa135328155/grand-theft-auto-vi-pre-orders-begin-on-june-25",
+    "anchor": "tracker-2026-06-18-preorder-date",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-06-24",
+    "title": "Publisher names console prices",
+    "fact": "Take-Two listed the console game at $79.99 and the Ultimate Edition at $99.99.",
+    "source": "https://www.take2games.com/ir/news/rockstar-games-announces-pre-orders-grand-theft-auto-vi",
+    "anchor": "tracker-2026-06-24-publisher-prices",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-06-24",
+    "title": "Rockstar explains preorders",
+    "fact": "Rockstar’s preorder announcement described GTA VI as a single-player experience on the announced consoles.",
+    "source": "https://www.rockstargames.com/newswire/article/5171972o3ak5oa/pre-order-grand-theft-auto-vi-on-june-25",
+    "anchor": "tracker-2026-06-24-rockstar-preorder",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-08-06",
+    "title": "Extended look announced",
+    "fact": "Rockstar announced an August 27 premiere for its extended look.",
+    "source": "https://www.rockstargames.com/newswire/article/9k2kaa1o3297k9/grand-theft-auto-vi-an-extended-look",
+    "anchor": "tracker-2026-08-06-extended-look-announced",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-08-27",
+    "title": "Extended look released",
+    "fact": "Rockstar released an extended look captured from PlayStation 5 footage.",
+    "source": "https://www.rockstargames.com/VI/an-extended-look",
+    "anchor": "tracker-2026-08-27-extended-look",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-09-17",
+    "title": "Soundtrack announced",
+    "fact": "Rockstar announced its official soundtrack album for November 19.",
+    "source": "https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19",
+    "anchor": "tracker-2026-09-17-album-announcement",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Vice City collectible preorders open",
+    "fact": "Rockstar opened preorders for a collector box sold separately from the game.",
+    "source": "https://www.rockstargames.com/newswire/article/9k2a49ook82o57/pre-order-the-goodtime-state-vice-city-collection-now-while-supplies-l",
+    "anchor": "tracker-2026-09-24-collection",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-10-08",
+    "title": "In-game radio preview",
+    "fact": "Rockstar published a preview of GTA VI’s radio stations.",
+    "source": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
+    "anchor": "tracker-2026-10-08-radio",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-10-08",
+    "title": "Rockstar Store collection",
+    "fact": "Rockstar announced GTA VI apparel and collectibles at its store.",
+    "source": "https://www.rockstargames.com/newswire/article/759875393o5253/grand-theft-auto-vi-collection-now-at-the-rockstar-store",
+    "anchor": "tracker-2026-10-08-store-collection",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-10-13",
+    "title": "Unverified PC release report",
+    "fact": "GamesBeat attributed a PC release-window claim to unnamed sources, and Rockstar’s product page gives no PC date.",
+    "source": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/",
+    "anchor": "tracker-2026-10-13-gamesbeat-report",
+    "type": "unverified",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-10-15",
+    "title": "Launch trailer",
+    "fact": "Rockstar published the GTA VI launch trailer.",
+    "source": "https://www.rockstargames.com/VI/launch-trailer",
+    "anchor": "tracker-2026-10-15-launch-trailer",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-10-29",
+    "title": "Original score announced",
+    "fact": "Rockstar announced an official original score by Justice.",
+    "source": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice",
+    "anchor": "tracker-2026-10-29-score",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Console preload detailed",
+    "fact": "Rockstar published digital preload instructions for the announced consoles.",
+    "source": "https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10",
+    "anchor": "tracker-2026-11-03-preload-announced",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-05",
+    "title": "Launch gallery opened",
+    "fact": "Rockstar published a gallery of GTA VI screenshots.",
+    "source": "https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery",
+    "anchor": "tracker-2026-11-05-gallery",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-09",
+    "title": "Take-Two reiterates console launch",
+    "fact": "Take-Two still listed November 19, 2026 for PS5 and Xbox Series X|S.",
+    "source": "https://www.take2games.com/ir/news/take-two-interactive-software-inc-reports-results-fiscal-4",
+    "anchor": "tracker-2026-11-09-fiscal-q2-2027",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-09",
+    "title": "Launch festival announced",
+    "fact": "Rockstar announced a live event in Miami to mark the game’s launch.",
+    "source": "https://www.rockstargames.com/newswire/article/o39o87a435a25a/grand-theft-auto-vi-the-festival",
+    "anchor": "tracker-2026-11-09-festival",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-10",
+    "title": "Console preload opens",
+    "fact": "Rockstar announced that digital copies could be preloaded on PS5 and Xbox Series X|S.",
+    "source": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
+    "anchor": "tracker-2026-11-10-preload-live",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Console launch",
+    "fact": "Take-Two confirmed GTA VI was available on PS5 and Xbox Series X|S.",
+    "source": "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available",
+    "anchor": "tracker-2026-11-19-console-launch",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-20",
+    "title": "Soundtrack released",
+    "fact": "Rockstar announced that the official soundtrack album was available.",
+    "source": "https://www.rockstargames.com/newswire/article/k4a8955a93o747/grand-theft-auto-vi-the-album-now-available",
+    "anchor": "tracker-2026-11-20-album",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Deluxe soundtrack released",
+    "fact": "Rockstar announced the deluxe soundtrack on music streaming services.",
+    "source": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
+    "anchor": "tracker-2026-11-23-deluxe-album",
+    "type": "official",
+    "checkedOn": "2026-12-02"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "PC status rechecked",
+    "fact": "We found no PC edition or release date on Rockstar’s official GTA VI product page.",
+    "source": "https://www.rockstargames.com/VI",
+    "anchor": "tracker-2026-12-02-pc-status",
+    "type": "check",
+    "checkedOn": "2026-12-02"
+  }
+]
