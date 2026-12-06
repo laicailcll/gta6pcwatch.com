@@ -50,6 +50,8 @@ footer { color: #c6c9db; padding-block: 1.2rem; font-size: .85rem; }
   th, td { padding: .4rem .3rem; }
   th:first-child { width: 37%; }
   th:nth-child(2) { width: 23%; }
+  .evidence[aria-labelledby="current-status"] th:first-child { width: 27%; }
+  .evidence[aria-labelledby="current-status"] th:nth-child(2) { width: 40%; }
 }
 
 @media (max-width: 22rem) {
