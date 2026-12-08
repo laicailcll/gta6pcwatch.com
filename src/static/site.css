@@ -58,3 +58,51 @@ footer { color: #c6c9db; padding-block: 1.2rem; font-size: .85rem; }
   th, td { padding-inline: .25rem; }
   .answer { line-height: 1.42; }
 }
+
+:where(body:has(#current-status)) {
+  line-height: 1.6;
+}
+
+:where(body:has(#current-status)) .masthead {
+  background: #1b2030;
+}
+
+:where(body:has(#current-status)) .masthead .site-nav a {
+  font-size: clamp(.775rem, 3.25vw, .875rem);
+}
+
+:where(body:has(#current-status)) h1 {
+  font-size: clamp(1.75rem, 7vw, 3rem);
+  line-height: 1.14;
+  letter-spacing: -.035em;
+}
+
+:where(body:has(#current-status)) h2 {
+  font-size: clamp(1.2rem, 4.5vw, 1.5rem);
+  line-height: 1.28;
+}
+
+:where(body:has(#current-status)) .answer {
+  font-size: clamp(1.0625rem, 4.25vw, 1.125rem);
+  line-height: 1.5;
+}
+
+:where(body:has(#current-status)) .answer strong {
+  font-weight: 650;
+}
+
+.evidence[aria-labelledby="current-status"] table {
+  background: #222738;
+  font-size: clamp(.8125rem, 3.4vw, .9375rem);
+  line-height: 1.46;
+}
+
+.evidence[aria-labelledby="current-status"] thead th {
+  background: #303950;
+}
+
+.evidence[aria-labelledby="current-status"] time {
+  color: #c6c9db;
+  font-size: clamp(.75rem, 3.1vw, .875rem);
+  font-variant-numeric: tabular-nums;
+}
