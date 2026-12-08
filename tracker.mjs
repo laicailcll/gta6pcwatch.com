@@ -23,8 +23,8 @@ const faq = [
   [
     "Can I preorder GTA 6 now?",
     "The console game is on sale, and the official pages checked show no PC preorder.",
-    "/gta-6-price",
-    "GTA 6 price and preorder status"
+    "/gta-6-pre-order-pc",
+    "GTA 6 PC preorder status"
   ],
   [
     "How much will GTA 6 cost on PC?",
