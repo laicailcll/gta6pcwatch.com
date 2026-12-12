@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-lastmod" content="2026-12-12">
+  <meta name="description" content="GTA 6 streaming on Windows but the controller does nothing? Check Windows input, browser input, and which device your Xbox controller is paired with.">
+  <link rel="canonical" href="https://gta6pcwatch.com/gta-6-remote-play-controller-pc">
+  <link rel="stylesheet" href="/site.css">
+  <title>GTA 6 on PC: Xbox Remote Play Controller Not Working?</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="shell"><a href="/">GTA 6 <span>PC Watch</span></a></div></header>
+  <main class="shell" id="main">
+    <section class="intro">
+      <h1>GTA 6 on PC: Xbox Remote Play controller not working?</h1>
+      <p class="answer"><strong>If GTA VI is already streaming to Windows but the controller does nothing, test its buttons in Windows first, then check whether your browser sees those inputs.</strong> <a href="https://support.microsoft.com/en-us/servicing/os/windows/2017/01/how-to-run-control-panel-tools-by-typing-a-command">Windows controller tool</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API">Browser input guide</a></p>
+      <p class="checked">Sources checked <time datetime="2026-12-12">December 12, 2026</time>.</p>
+    </section>
+    <div class="details">
+      <section>
+        <h2>Check whether Windows receives the buttons and sticks</h2>
+        <p data-fact="1">Press <kbd>Win</kbd> + <kbd>R</kbd>, enter <code>joy.cpl</code>, select the controller and open <strong>Properties → Test</strong>. Press a face button and move a stick. If the indicators stay still, troubleshoot the controller connection in Windows before changing Remote Play settings. <a href="https://support.microsoft.com/en-us/servicing/os/windows/2017/01/how-to-run-control-panel-tools-by-typing-a-command">Microsoft’s command list</a> · <a href="https://learn.microsoft.com/en-gb/answers/questions/5884951/xbox-series-controller-connecting-on-pc-but-accept">Windows test steps from a Microsoft Q&amp;A moderator</a></p>
+        <p data-fact="2">If a controller disappears after Windows wakes, Xbox Support suggests turning the controller back on or disconnecting and reconnecting it. Run the same input test again after that check. For supported device connections and what they establish, see the <a href="/gta-6-pc-controller-support">GTA VI PC controller support guide</a>. <a href="https://support.xbox.com/en-US/help/games-apps/cloud-gaming/troubleshoot-cloud-gaming-windows">Xbox Windows troubleshooting</a></p>
+      </section>
+      <section>
+        <h2>Check for input in the browser you actually use</h2>
+        <p data-fact="3">If you launch Remote Play in a browser, open the live example linked from MDN’s Gamepad API guide in that same browser. Keep the example tab in front and press a button or move a stick. MDN documents that a gamepad connected before the page opened needs input before the focused page receives the connection event. If the Windows test responds but the example stays idle, you have narrowed the problem to the browser input path without changing any GTA VI settings. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API#working_with_the_gamepad_object">MDN browser controller test</a></p>
+        <p data-fact="4">For the Windows Xbox app, use the Windows input test first and Xbox’s app instructions for the stream. Xbox’s GTA VI guide uses Remote Play to send the game from an Xbox Series X or Series S to your PC. A successful browser test only shows that the browser recognizes the controller. <a href="https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/">Xbox’s GTA VI Remote Play steps</a> · <a href="/gta-6-xbox-cloud-gaming-pc">GTA VI streaming options for PC</a></p>
+        <figure>
+          <img src="/assets/gta-6-remote-play-controller-pc.webp" width="1000" height="550" style="max-width:100%;height:auto" loading="lazy" alt="Controller checks in order: look for button and stick movement in Windows, test input in the active browser tab, then check whether the controller is connected to the PC or console.">
+          <figcaption>Start with the device receiving the input, then check the streaming client.</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>Check which device owns the wireless connection</h2>
+        <p data-fact="5">If you use the same supported Xbox controller on both a PC and a console, double-tap <strong>Pair</strong> to switch between the saved Bluetooth and Xbox Wireless hosts. This applies to controllers with Xbox’s device-switching firmware and both hosts already paired. Once you switch, rerun the Windows input test to see which device is receiving the buttons. <a href="https://news.xbox.com/en-us/2021/09/08/xbox-controller-firmware-update-rolling-out-to-insiders-starting-today/">Xbox device-switching firmware notes</a></p>
+        <p data-fact="6">If the stream stays open but controls do nothing, test with the controller itself. Xbox’s Remote Play troubleshooting page says mouse and keyboard are unsupported for that mode. Its controller section links to the applicable connection guides. <a href="https://support.xbox.com/en-US/help/games-apps/troubleshooting/troubleshoot-remote-play-gaming">Xbox Remote Play input troubleshooting</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
+</body>
+</html>
