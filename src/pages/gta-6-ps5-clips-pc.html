@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-lastmod" content="2026-12-14">
+  <meta name="description" content="Copy a GTA 6 clip from PS5 to Windows by USB. Check the file type, verify the copy with PowerShell, and save a checksum for future backups.">
+  <link rel="canonical" href="https://gta6pcwatch.com/gta-6-ps5-clips-pc">
+  <link rel="stylesheet" href="/site.css">
+  <title>GTA 6 PS5 Clips on PC: Copy and Verify a USB Export</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="shell"><a href="/">GTA 6 <span>PC Watch</span></a></div></header>
+  <main class="shell" id="main">
+    <section class="intro">
+      <h1>How to copy GTA 6 PS5 clips to your PC and verify them</h1>
+      <p class="answer"><strong>In PS5 Media Gallery, select your GTA VI clip and choose More → Copy to USB Drive. On Windows, copy the file from USB and compare the two copies with PowerShell before deleting either one.</strong> <a href="https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/">PlayStation export steps</a> · <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft file verification documentation</a></p>
+      <p class="checked">Official sources checked <time datetime="2026-12-14">December 14, 2026</time>.</p>
+    </section>
+    <div class="details">
+      <section>
+        <h2>Export from Media Gallery and identify the file</h2>
+        <p data-fact="1">Plug a USB drive into your PS5, open Media Gallery, choose the clip, and select <strong>More → Copy to USB Drive</strong>. Connect the drive to your PC, open it in File Explorer, and copy the clip into your archive folder. This transfers a media file. For separate questions about the console, see <a href="/gta-6-ps5">GTA 6 on PS5 and Xbox</a>. <a href="https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/">Sony’s Media Gallery instructions</a></p>
+        <p data-fact="2">The PS5 Media Gallery can also display supported videos and pictures from the drive under the USB tab. Preview the exported clip there if you want to check that you picked the right moment before unplugging the drive. <a href="https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/">Sony’s USB tab instructions</a></p>
+        <p data-fact="3">In Windows File Explorer, select <strong>View → Show → File name extensions</strong> before troubleshooting a clip that fails to import. If the file ends in <code>.webm</code>, changing its name to end in <code>.mp4</code> leaves the original format intact. Keep the original extension on the archive copy. <a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows">Microsoft’s file extension guide</a></p>
+      </section>
+      <section>
+        <h2>Check that the Windows copy matches the USB export</h2>
+        <p data-fact="4">Use <code>Get-FileHash</code> on both files with SHA-256. Replace the example paths below with the actual USB and archive paths, keeping the quotes around each. Matching hashes verify that the Windows file matches the USB export byte for byte. If both commands return a hash and the hashes differ, keep the USB version and check the two paths before copying again. <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft’s Get-FileHash reference</a></p>
+        <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>Get-FileHash -LiteralPath 'E:\Capture\clip.mp4' -Algorithm SHA256
+Get-FileHash -LiteralPath 'C:\Clips\clip.mp4' -Algorithm SHA256</code></pre>
+        <figure>
+          <img src="/assets/gta-6-ps5-clips-pc.webp" width="1000" height="480" style="max-width:100%;height:auto" loading="lazy" alt="Copy the clip from PS5 to USB, match the USB and Windows SHA-256 hashes, and save the hash to check a later restore.">
+          <figcaption>Use the USB copy as the reference for the first comparison and the saved hash for later restores.</figcaption>
+        </figure>
+        <p data-fact="5">Play the Windows copy separately and listen for the audio you want to keep. A hash comparison checks the two files’ contents against each other. Playing the clip checks whether the footage and audio you need are present. If you trim the footage, keep the verified original apart from the edit. <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft’s explanation of content hashes</a> · <a href="https://www.playstation.com/en-us/support/games/ps5-edit-share-screenshots-clips/">PlayStation’s clip editing guide</a></p>
+      </section>
+      <section>
+        <h2>Save a checksum you can use after the USB drive is gone</h2>
+        <p data-fact="6">Once the hashes match, save the archive filename and its SHA-256 value in a text file alongside the clip. Keep an independent copy of that note with your backup. If you later restore the clip to another drive, hash the restored file and compare it with the saved value. A drive letter or filename can change while the file contents keep the same hash. <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash">Microsoft’s reference on comparing file contents</a></p>
+        <p data-fact="7">If you recorded the clip on an Xbox instead, follow the <a href="/gta-6-xbox-clips-pc">GTA 6 Xbox clips on PC</a> guide for its console-specific export steps. <a href="https://support.xbox.com/en-US/help/games-apps/my-games-apps/manage-clips-with-upload-studio">Xbox’s Captures guide</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
+</body>
+</html>
