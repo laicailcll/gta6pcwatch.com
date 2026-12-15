@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-lastmod" content="2026-12-15">
+  <meta name="description" content="Check NAT Type 3 in PS Remote Play on Windows and use the Wi-Fi report to see whether your PC disconnected during a GTA 6 session.">
+  <link rel="canonical" href="https://gta6pcwatch.com/gta-6-ps-remote-play-connection-pc">
+  <link rel="stylesheet" href="/site.css">
+  <title>GTA 6 PS Remote Play on PC: NAT Type 3 and Disconnects</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="shell"><a href="/">GTA 6 <span>PC Watch</span></a></div></header>
+  <main class="shell" id="main">
+    <section class="intro">
+      <h1>Why does GTA 6 Remote Play disconnect on my PC?</h1>
+      <p class="answer"><strong>If PS Remote Play won’t connect to your PS5, check the NAT type in the Windows app. If the stream starts and then drops on Wi-Fi, check whether Windows recorded a disconnect at that moment.</strong></p>
+      <p class="checked">Checked <time datetime="2026-12-15">December 15, 2026</time> against <a href="https://remoteplay.dl.playstation.net/remoteplay/lang/gb/1100006.html">PlayStation’s connection guide</a> and <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report">Microsoft’s Wi-Fi report guide</a>.</p>
+    </section>
+    <div class="details">
+      <section>
+        <h2>Does NAT Type 3 mean the game can’t connect?</h2>
+        <p data-fact="1">Open <strong>PS Remote Play → Settings → Information</strong> on the Windows PC. Sony says NAT Type 3 can prevent a Remote Play connection. That warning alone can’t tell you why a session that was already running ended. <a href="https://remoteplay.dl.playstation.net/remoteplay/lang/gb/1100006.html">Sony’s NAT guidance</a></p>
+        <p data-fact="2">If the app can’t find your PS5, put both devices on the same network. On the console, open <strong>Settings → System → Remote Play → Pair Device</strong> and enter the displayed number in the PC app. Try connecting while you’re still at home before testing from another network. <a href="https://remoteplay.dl.playstation.net/remoteplay/lang/gb/1100006.html">Manual pairing instructions</a></p>
+      </section>
+      <section>
+        <h2>Did the PC lose Wi-Fi when the picture froze?</h2>
+        <p data-fact="3">Write down the time of the interruption. On the Windows PC used for the stream, open Command Prompt as administrator and run <code>netsh wlan show wlanreport</code>. Open the HTML report at the path Windows displays. It groups the last three days of Wi-Fi events by session. Skip this check if your PC used Ethernet throughout. <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report">Create the Windows report</a></p>
+        <p data-fact="4">Select the part of the Wi-Fi summary chart that covers the interruption. In <strong>Wireless Sessions</strong>, check the network name and read <strong>Disconnection Reason</strong> and <strong>Events</strong> for that session. A disconnect at the same time gives you a local Wi-Fi issue to investigate. An error from an earlier session on a different network tells you little about this freeze. <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report">Microsoft’s session fields</a></p>
+        <figure>
+          <img src="/assets/gta-6-ps-remote-play-connection-pc.webp" width="1000" height="480" style="max-width:100%;height:auto" loading="lazy" alt="For a failed connection, check NAT in the PC app. For a dropped stream, match the time to a Windows wireless session and inspect its events.">
+          <figcaption>Compare the time of the freeze with the session on the PC that displayed GTA VI.</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>What should I check before another attempt?</h2>
+        <p data-fact="5">If the report points to an adapter problem, match the session’s <strong>Interface GUID</strong> to the GUID under <strong>Network adapters</strong>. Check that entry’s driver version and any <strong>Problem number</strong>. Windows includes hidden adapters in the list, so picking the first one can send you to the wrong device. <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report">Adapter details</a> · <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows">Microsoft Wi-Fi troubleshooting</a></p>
+        <p data-fact="6">If Wi-Fi stayed connected, the report alone can’t establish the cause. Try a wired connection and pause other heavy downloads while you repeat the test. Sony recommends Ethernet for unstable streams and notes that competing traffic can affect playback. <a href="https://remoteplay.dl.playstation.net/remoteplay/lang/gb/1100006.html">Sony’s stability checks</a></p>
+        <p data-fact="7">If you ask for help, share only the relevant event and time after removing identifiers. The full report can include your Windows username, computer name, network names and adapter addresses. <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report">What the report contains</a></p>
+        <p>For console compatibility, see <a href="/gta-6-ps5">GTA 6 on PS5</a>. If the picture keeps moving but the controls stop responding, check <a href="/gta-6-pc-controller-support">GTA 6 controller support on PC</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
+</body>
+</html>
