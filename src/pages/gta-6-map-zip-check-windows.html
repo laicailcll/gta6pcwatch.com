@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-lastmod" content="2026-12-18">
+  <meta name="description" content="Check the exact byte counts and SHA-256 fingerprints of the Leonida map ZIP and extracted JPG, and identify the separate cover poster.">
+  <link rel="canonical" href="https://gta6pcwatch.com/gta-6-map-zip-check-windows">
+  <link rel="stylesheet" href="/site.css">
+  <title>How to Check the GTA 6 Printable Map Download on Windows</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="shell"><a href="/">GTA 6 <span>PC Watch</span></a></div></header>
+  <main class="shell" id="main">
+    <section class="intro"><h1>How to Check the GTA 6 Printable Map Download on Windows</h1><p class="answer"><strong>To check your GTA 6 map download, compare the ZIP with the ZIP fingerprint below, or the extracted JPG with the JPG fingerprint. The two files have different fingerprints even when the download is complete.</strong></p>
+<p class="checked">We downloaded the printable map and cover separately from <a href="https://www.rockstargames.com/VI/media">Rockstar's media gallery</a> on December 18, 2026. The measurements below describe those copies.</p></section><div class="details" style="overflow-wrap:anywhere">
+<section><h2>Which file are you checking?</h2>
+<p data-fact="1">Open the <a href="https://media-rockstargames-com.akamaized.net/VI/downloads/artwork_wallpapers/Leonida_Map_Poster_Printable.zip">official printable map ZIP</a>. Its only member is <code>Leonida_Map_Poster_Printable.jpg</code>. If you already extracted that image, keep it; you can do the check at either stage.</p>
+<p data-fact="2">Our map ZIP measured <strong>45,419,826 bytes</strong>; its extracted image measured <strong>46,690,654 bytes</strong>. In Windows file Properties, compare Size in bytes for the file you have. A rounded MB label can hide a difference.</p>
+<figure><img src="/assets/gta-6-map-zip-check-windows.webp" width="880" height="220" style="max-width:100%;height:auto" alt="Match the downloaded ZIP with the archive reference or the extracted JPG with the image reference."></figure></section>
+<section><h2>How do I compare the fingerprint?</h2>
+<p data-fact="3">Open PowerShell in the folder containing your download. Run <code>Get-FileHash -LiteralPath '.\Leonida_Map_Poster_Printable.zip' -Algorithm SHA256</code>. Compare the Hash field with the ZIP value below. For the extracted image, change the filename extension in the command to .jpg. Uppercase and lowercase hexadecimal letters represent the same value.</p>
+<p data-fact="4"><strong>Map ZIP SHA-256</strong><br><code>6871bed752b2ee2b8c7be024f31c641a0bd22c3c70c737a6763a6d7117d9134b</code></p>
+<p data-fact="5"><strong>Map JPG SHA-256</strong><br><code>7ef9038e6e5ba00d7186dd96bf94d725e139d01d2f3469635ec2c2d8954ceaa2</code></p>
+<p data-fact="6">A match identifies the same bytes we downloaded. These are our measurements. If a value differs, check the filename and download again from the gallery before drawing a conclusion: a newer official file would also give a different result.</p></section>
+<section><h2>Did you pick the cover instead?</h2>
+<p data-fact="7">The separate <a href="https://media-rockstargames-com.akamaized.net/VI/downloads/artwork_wallpapers/Cover_Art_Poster_Printable.zip">printable cover ZIP</a> measured 34,287,913 bytes and contained <code>Cover_Art_Poster_Printable.jpg</code> (35,790,408 bytes). Its extracted JPG fingerprint is <code>0f06ee38a7279f08fcbb9ca6c39c22da1200b8723a10249bf25cd3b265cd0743</code>. A match here identifies the cover even if someone renamed it “map.jpg”.</p>
+<p>For the places labeled on the poster, see the <a href="/gta-6-map">GTA 6 map</a>. For a desktop crop, see <a href="/gta-6-pc-wallpaper-download">GTA 6 PC wallpapers</a>.</p></section></div>  </main>
+  <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
+</body>
+</html>
