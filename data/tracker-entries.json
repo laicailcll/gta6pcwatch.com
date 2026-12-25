@@ -272,5 +272,14 @@
       "href": "/gta-6-steam",
       "label": "GTA 6 Steam store and preorder checks"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Official product platform list rechecked",
+    "fact": "The accessible Rockstar GTA VI product page displayed availability on PlayStation 5 and Xbox Series X|S; the platform list did not name a Windows edition or PC release date. This check did not recheck every storefront or publisher report.",
+    "source": "https://www.rockstargames.com/VI",
+    "anchor": "tracker-2026-12-25-pc-status",
+    "type": "check",
+    "checkedOn": "2026-12-25"
   }
 ]

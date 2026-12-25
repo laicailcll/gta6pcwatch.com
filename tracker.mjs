@@ -118,7 +118,7 @@ export async function makeTracker() {
     `<h3>${escapeHtml(question)}</h3>\n<p>${escapeHtml(answer)} <a href="${url}">${escapeHtml(label)}</a></p>`).join('\n');
   return {
     home(html) {
-      html = html.replace(/(<meta name="page-lastmod" content=")\d{4}-\d{2}-\d{2}(")/, `$1${lastmod}$2`);
+      html = html.replace(/(<meta name="page-lastmod" content=")(\d{4}-\d{2}-\d{2})(")/, (_, start, authoredDate, end) => start + [authoredDate, lastmod].sort().at(-1) + end);
       html = replaceMarker(html, 'schema', `<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>`);
       html = replaceMarker(html, 'faq', faqHtml);
       html = replaceMarker(html, 'timeline', entries.filter(e => e.type !== 'unverified').map(entryItem).join('\n'));
