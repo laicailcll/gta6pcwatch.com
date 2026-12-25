@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-lastmod" content="2026-12-18">
+  <meta name="page-lastmod" content="2026-12-25">
   <meta name="description" content="Check the exact byte counts and SHA-256 fingerprints of the Leonida map ZIP and extracted JPG, and identify the separate cover poster.">
   <link rel="canonical" href="https://gta6pcwatch.com/gta-6-map-zip-check-windows">
   <link rel="stylesheet" href="/site.css">
@@ -26,7 +26,12 @@
 <p data-fact="6">A match identifies the same bytes we downloaded. These are our measurements. If a value differs, check the filename and download again from the gallery before drawing a conclusion: a newer official file would also give a different result.</p></section>
 <section><h2>Did you pick the cover instead?</h2>
 <p data-fact="7">The separate <a href="https://media-rockstargames-com.akamaized.net/VI/downloads/artwork_wallpapers/Cover_Art_Poster_Printable.zip">printable cover ZIP</a> measured 34,287,913 bytes and contained <code>Cover_Art_Poster_Printable.jpg</code> (35,790,408 bytes). Its extracted JPG fingerprint is <code>0f06ee38a7279f08fcbb9ca6c39c22da1200b8723a10249bf25cd3b265cd0743</code>. A match here identifies the cover even if someone renamed it “map.jpg”.</p>
-<p>For the places labeled on the poster, see the <a href="/gta-6-map">GTA 6 map</a>. For a desktop crop, see <a href="/gta-6-pc-wallpaper-download">GTA 6 PC wallpapers</a>.</p></section></div>  </main>
+<p>For the places labeled on the poster, see the <a href="/gta-6-map">GTA 6 map</a>. For a desktop crop, see <a href="/gta-6-pc-wallpaper-download">GTA 6 PC wallpapers</a>.</p></section></div>    <section class="evidence" aria-labelledby="reader-check">
+    <h2 id="reader-check">Copyable hash and size check</h2>
+    <p>From the folder containing the original download, Windows PowerShell can display the exact byte count and SHA-256 together. The following commands only read the file.</p><pre><code>Get-Item -LiteralPath '.\Leonida_Map_Poster_Printable.zip' | Select-Object Name,Length
+Get-FileHash -LiteralPath '.\Leonida_Map_Poster_Printable.zip' -Algorithm SHA256</code></pre><p>Compare Length (bytes) and Hash against the ZIP values above, not the JPG values. A same-size mismatch does not prove whether the file was modified or the official download changed. Re-open the original gallery and compare again; keep the measured download date with the fingerprint.</p>
+  </section>
+  </main>
   <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
 </body>
 </html>

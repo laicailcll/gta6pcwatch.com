@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-lastmod" content="2026-12-13">
+  <meta name="page-lastmod" content="2026-12-25">
   <meta name="description" content="Save a GTA 6 Xbox clip to Windows. Check for an online-only OneDrive file, keep an independent copy, and diagnose an upload blocked by storage quota.">
   <link rel="canonical" href="https://gta6pcwatch.com/gta-6-xbox-clips-pc">
   <link rel="stylesheet" href="/site.css">
@@ -39,6 +39,10 @@
         <p data-fact="6">A full personal Microsoft cloud account can block new uploads even when your PC has free disk space. Check the account’s storage breakdown. Microsoft includes OneDrive Recycle Bin items and Outlook.com attachments in that cloud allowance, so older clips may still be visible while a new upload is blocked. Use the Xbox external-drive option if you need the clip before the quota issue is resolved. <a href="https://support.microsoft.com/en-us/onedrive/my-onedrive-says-it-s-full">Microsoft’s storage quota guide</a> · <a href="https://support.microsoft.com/en-us/onedrive/what-is-microsoft-cloud-storage">What counts toward Microsoft cloud storage</a></p>
       </section>
     </div>
+    <section class="evidence" aria-labelledby="reader-check">
+    <h2 id="reader-check">Use a second copy to distinguish sync from backup</h2>
+    <p>In a hypothetical test, a clip visible in a OneDrive folder but unavailable without network access is not yet an independently verified local backup. Copy it into a folder outside the sync root, confirm playback there, and use PowerShell <code>Get-FileHash -Algorithm SHA256 -LiteralPath</code> followed by the quoted file path on each copy. Compare only after both are locally readable. Do not erase the original capture until the intended copy has been verified.</p><p>For the equivalent two-file check after a PlayStation USB export, see the <a href="/gta-6-ps5-clips-pc">PS5 clip checksum walkthrough</a>.</p>
+  </section>
   </main>
   <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
 </body>

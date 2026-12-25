@@ -106,3 +106,11 @@ footer { color: #c6c9db; padding-block: 1.2rem; font-size: .85rem; }
   font-size: clamp(.75rem, 3.1vw, .875rem);
   font-variant-numeric: tabular-nums;
 }
+
+/* Keep the new practical checks readable without page-wide scrolling. */
+section[aria-labelledby="reader-check"] { max-width: 46rem; padding-block: 1.25rem; border-top: 1px solid #3c4052; }
+section[aria-labelledby="reader-check"] p + p { margin-top: .65rem; }
+section[aria-labelledby="reader-check"] pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #1e2232; padding: .75rem; }
+section[aria-labelledby="reader-check"] code { overflow-wrap: anywhere; }
+#pc-playing-guides ~ section { scroll-margin-top: 1rem; }
+section[aria-labelledby="pc-playing-guides"] p + p { margin-top: .65rem; }

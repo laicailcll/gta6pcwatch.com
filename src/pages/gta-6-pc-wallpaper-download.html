@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-lastmod" content="2026-12-18">
+  <meta name="page-lastmod" content="2026-12-25">
   <meta name="description" content="Find landscape and ultrawide GTA VI artwork in Rockstar’s download, distinguish logo variants and avoid picking phone images or printable posters.">
   <link rel="canonical" href="https://gta6pcwatch.com/gta-6-pc-wallpaper-download">
   <link rel="stylesheet" href="/site.css">
@@ -28,6 +28,10 @@
 <section><h2>Which files slip past a simple filename search?</h2>
 <p data-fact="6">A search for names ending in <code>_phone.jpg</code> finds 19 images. In <strong>Jason_and_Lucia_02</strong>, two more end in <code>_phone_A.jpg</code> and <code>_phone_B.jpg</code>. Include both when separating phone crops from desktop files.</p>
 <p data-fact="7">The four JPGs in <strong>Leonida_Map_and_Cover_Art_Poster</strong> have no screen-format suffix. They are a map and a cover poster, each with an additional file labeled Printable. Keep them together if you sort the archive by format. See the <a href="/gta-6-map">GTA 6 map</a> for the map itself. To verify the extracted poster, use the <a href="/gta-6-map-zip-check-windows">GTA 6 map ZIP check for Windows</a>.</p></section></div>
+    <section class="evidence" aria-labelledby="reader-check">
+    <h2 id="reader-check">Select desktop crops without renaming the original archive</h2>
+    <p>To keep the original archive intact, extract into a new folder and run this read-only PowerShell search from that folder. It lists the desktop candidates with their paths, including the rooftop filename described above.</p><pre><code>Get-ChildItem -Recurse -File -Filter *.jpg | Where-Object { $_.Name -match '_(landscape|ultrawide)\.jpg$' } | Select-Object FullName,Length</code></pre><p>On the December 18 snapshot, the expected match count is 27 + 20 = 47; the two suffix groups do not overlap. A different count means you should check the archive version or extraction, not delete the other crops. The wallpaper folder is not the separate <a href="/gta-6-map-zip-check-windows">printable map archive</a>.</p>
+  </section>
   </main>
   <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
 </body>

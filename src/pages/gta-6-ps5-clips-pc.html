@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-lastmod" content="2026-12-14">
+  <meta name="page-lastmod" content="2026-12-25">
   <meta name="description" content="Copy a GTA 6 clip from PS5 to Windows by USB. Check the file type, verify the copy with PowerShell, and save a checksum for future backups.">
   <link rel="canonical" href="https://gta6pcwatch.com/gta-6-ps5-clips-pc">
   <link rel="stylesheet" href="/site.css">
@@ -42,6 +42,10 @@ Get-FileHash -LiteralPath 'C:\Clips\clip.mp4' -Algorithm SHA256</code></pre>
         <p data-fact="7">If you recorded the clip on an Xbox instead, follow the <a href="/gta-6-xbox-clips-pc">GTA 6 Xbox clips on PC</a> guide for its console-specific export steps. <a href="https://support.xbox.com/en-US/help/games-apps/my-games-apps/manage-clips-with-upload-studio">Xbox’s Captures guide</a></p>
       </section>
     </div>
+    <section class="evidence" aria-labelledby="reader-check">
+    <h2 id="reader-check">Verify the correct clip before comparing copies</h2>
+    <p>When two captures have similar names, first play the USB export and note its opening frame and duration. Then keep the full filename and byte count alongside the hash. A matching hash proves the Windows copy equals the chosen exported file; it does not prove that you chose the intended capture, or that the export includes every moment you wanted. Keep the console original until the correct clip plays from the archive.</p><p>For a console-to-PC story save rather than a video, see the <a href="/gta-6-pc-save-transfer">save migration status</a>.</p>
+  </section>
   </main>
   <footer class="shell">GTA 6 PC Watch is an independent release tracker. <a href="/privacy">Privacy</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
 </body>
