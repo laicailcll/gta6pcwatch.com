@@ -1,0 +1,6 @@
+question,checked,source_url,evidence_limit
+Shared versions,2026-12-29,https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.15,Maintainer documentation; no local functional test
+Catalogue availability,2026-12-29,https://github.com/CrumbleCode/aVIary/issues/77,Maintainer documentation; no local functional test
+Manual recognition,2026-12-29,https://github.com/CrumbleCode/aVIary/issues/61,Maintainer documentation; no local functional test
+Transfer selection,2026-12-29,https://github.com/CrumbleCode/aVIary/issues/74,Maintainer documentation; no local functional test
+Source review,2026-12-29,https://github.com/CrumbleCode/aVIary#mod-lists-and-sources,Maintainer documentation; no local functional test
